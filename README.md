@@ -83,3 +83,9 @@ intensity. Edit its parameters to change the simulation.
 - `diffraction_simulation.py`: standalone simulation example.
 - `units.py`: SI-based unit constants.
 - `data`: example input image stacks.
+  
+## Data
+
+The data folder contains two representative datasets used in this study:
+-microtube2D 1-00.tif: The first 10 frames of the raw dSTORM image sequence of cellular microtubules, corresponding to the experimental data shown in Fig. 3.
+-Line_1-10.tif: Simulated single-molecule localization data representing a line structure, used to demonstrate binary phase conversion with the FLCoS and corresponding to Fig. 4.
